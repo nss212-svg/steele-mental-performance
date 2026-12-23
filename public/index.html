@@ -54,29 +54,18 @@ footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:w
 .coach{position:relative;overflow:hidden;background:#0F2A4A;grid-template-columns:50% 1fr;gap:72px;padding:0 32px 0 0;min-height:480px;align-items:center}
 .coach .cut{align-self:stretch;display:flex;align-items:center;min-height:480px;padding:32px 130px 32px 32px;background:#fff;color:#0F2A4A;clip-path:polygon(0 0,100% 0,calc(100% - 120px) 100%,0 100%);transition:transform 1.1s cubic-bezier(.7,0,.15,1)}
 .coach.wait .cut{transform:translateX(-101%)}
-/* One breath */
-.breath{background:#071A30;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:40px 32px;overflow:hidden}
-.breath h2{font-size:clamp(44px,5vw,76px)}.breath p{font-size:22px;max-width:19em;margin-top:22px}
-.orb{position:relative;justify-self:center;width:560px;max-width:100%;aspect-ratio:1;border:0;padding:0;background:none;color:#0F2A4A;font:600 27px/1.1 'Sofia Sans Semi Condensed',sans-serif;cursor:pointer;border-radius:50%}
-.orb:focus-visible{outline-offset:-4px}
-.orb i{position:absolute;inset:9%;border-radius:50%;border:2px solid #5F7C9E;transform:scale(.47);transition:transform .9s ease-in-out}
-.orb i:nth-child(1){inset:0}.orb i:nth-child(2){inset:4.5%}.orb i:nth-child(3){background:#fff;border-color:#fff}
-.orb span{position:relative}.orb:not([data-s=in],[data-s=out]):hover i:nth-child(3){transform:scale(.5)}
-.orb[data-s=in] i{transform:scale(1);transition:transform 4s cubic-bezier(.4,0,.3,1)}
-.orb[data-s=out] i{transform:scale(.47);transition:transform 6s cubic-bezier(.4,0,.4,1)}
-.orb[data-s=in] i:nth-child(2),.orb[data-s=out] i:nth-child(2){transition-delay:.12s}.orb[data-s=in] i:nth-child(1),.orb[data-s=out] i:nth-child(1){transition-delay:.24s}
 /* Play drawings */
 .skills>h2{padding-bottom:10px}.skills>p{padding:0 32px 34px;font-size:20px}
 .skills li{grid-template-columns:1fr 440px 270px;gap:40px;align-items:center;padding:20px 32px}
 .play{border:0;background:none;padding:0;cursor:pointer;width:100%;color:inherit}.play svg{width:100%;height:auto;overflow:visible;fill:none;stroke:#0F2A4A;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
 .play .n{stroke:#8297AE}.play .m{stroke-width:6}.play .ball{fill:#0F2A4A;stroke:none}.play .ring,.play .hit{transform-box:fill-box;transform-origin:center}
+nav a{white-space:nowrap}
 @media(max-width:1100px){.skills li{grid-template-columns:1fr 360px}.skills li p{grid-column:1/-1}}
 @media(max-width:800px){.hero{--H:100vw}.hero .pic{width:100%}@keyframes sweep{from{transform:translateX(calc(100vw + 26px))}}
 .go{display:grid}.go a:last-child{width:auto;padding-left:20px;clip-path:none}
 .hero .t{padding-right:20px}.coach{grid-template-columns:1fr;padding:0;gap:0;min-height:0}.coach .cut{min-height:190px;margin-right:36px;padding:24px 60px 24px 20px;clip-path:polygon(0 0,100% 0,calc(100% - 47px) 100%,0 100%)}.coach>div:last-child{padding:40px 20px 64px}
-nav a{white-space:nowrap;padding-inline:8px}.breath{grid-template-columns:minmax(0,1fr);gap:28px;padding:72px 20px 56px}.breath p{font-size:20px;margin-top:14px}.orb{width:370px}
-.skills>p{padding:0 20px 24px}.skills li{grid-template-columns:1fr;gap:14px;padding:24px 20px}.play{max-width:420px}}
-@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.orb[data-s] i{transform:scale(.47)}}
+nav a{white-space:nowrap;padding-inline:8px}.skills>p{padding:0 20px 24px}.skills li{grid-template-columns:1fr;gap:14px;padding:24px 20px}.play{max-width:420px}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -85,7 +74,6 @@ nav a{white-space:nowrap;padding-inline:8px}.breath{grid-template-columns:minmax
 <section class="hero"><div class="t"><h1>Mental performance coaching with Mike Steele</h1><p>Build the confidence, composure, and focus to perform at your best, in your sport and beyond.</p></div><div class="pic"><img src="mike.jpg" alt="Mike Steele outdoors beside an athletic field, wearing a black cap and glasses" width="674" height="648"></div></section>
 <div class="go"><a class="solid" href="#contact">Schedule sessions</a><a href="https://forms.gle/uB4Sv996ux8MWVwo7">Athlete intake form</a></div>
 <section class="why"><h2>It’s about reaching your potential.</h2><p>School, competition, and everyday life bring real pressure. Mental performance coaching gives athletes practical tools to manage that pressure, learn from mistakes, and play with confidence and joy.</p></section>
-<section class="breath"><div><h2>Try one slow breath</h2><p id="bt">In for four seconds, out for six. Tap the circle to start.</p></div><button class="orb" type="button" aria-describedby="bt"><i></i><i></i><i></i><span role="status">Start</span></button></section>
 <section class="w skills" id="skills"><h2>Skills athletes will build</h2><p>Tap a play to run it again.</p><ul>
 <li><h3>Emotional regulation and mental toughness</h3><button class="play" type="button" aria-label="Run the emotional regulation play again"><svg viewBox="0 0 420 190" data-e="calm" aria-hidden="true"><circle class="ring" cx="384" cy="96" r="21"/><path class="m" pathLength="1" d="M24 100L42 26L60 170L79 22L97 160L115 42L132 146L148 62C158 34 176 134 200 112S240 82 268 95S330 97 384 96"/><circle class="ball" cx="384" cy="96" r="11"/></svg></button><p>Stay calm, focused, and present in <span style="white-space:nowrap">high-stakes</span> moments.</p></li>
 <li><h3>Resilient confidence</h3><button class="play" type="button" aria-label="Run the resilient confidence play again" data-hit="M24 156C80 146 130 112 172 72"><svg viewBox="0 0 420 190" data-e="bounce" aria-hidden="true"><path class="n hit" pathLength="1" d="M185 34l22 24M208 35l-24 22"/><circle class="ring" cx="384" cy="96" r="21"/><path class="m" pathLength="1" d="M24 156C80 146 130 112 172 72C150 98 118 150 160 166S232 138 256 120S330 96 384 96"/><circle class="ball" cx="384" cy="96" r="11"/></svg></button><p>Recover from mistakes and stay composed on the field.</p></li>
@@ -100,12 +88,6 @@ nav a{white-space:nowrap;padding-inline:8px}.breath{grid-template-columns:minmax
 <script>
 (()=>{
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches,see=(el,at,fn)=>{const o=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){o.disconnect();fn()}},{threshold:at});o.observe(el)};
-// One breath: 4 seconds in, 6 seconds out
-const orb=document.querySelector('.orb'),word=orb.querySelector('span'),tip=document.getElementById('bt');let timers=[];
-const set=(s,w)=>{orb.dataset.s=s;word.textContent=w};
-orb.addEventListener('click',()=>{const on=orb.dataset.s==='in'||orb.dataset.s==='out';timers.forEach(clearTimeout);timers=[];
-if(on)return set('','Start');
-set('in','Breathe in');timers=[setTimeout(()=>set('out','Breathe out'),4000),setTimeout(()=>{set('','Again');tip.textContent='That was ten seconds. You can do it anywhere.'},10000)]});
 if(still)return;
 // The slash slides in beside the coach bio
 const coach=document.querySelector('.coach');coach.classList.add('wait');see(coach,.35,()=>coach.classList.remove('wait'));
