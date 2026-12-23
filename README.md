@@ -20,4 +20,4 @@ public/index.html    the whole site (styles and script inline)
 public/favicon.png   Steele Mental Performance tab icon
 ```
 
-Colors are at the top of the `<style>` block in `index.html` (navy and white).
+The styles are at the top of `index.html`. Main navy is `#0F2A4A`, the darker navy is `#071A30`, and teal `#00A99D` is only for the tempo dot.
