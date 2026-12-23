@@ -3,25 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Steele athletic site</title>
+<title>Steele Mental Performance</title>
 <link rel="icon" href="favicon.png" type="image/png">
 <meta name="description" content="Mental performance coaching for athletes in every sport. Powered by tempo.">
-<meta name="claude:search" content="Full website mockup for a mental performance coaching business in a bold athletic style, with a color switcher at the bottom to compare navy, jade, royal blue, light red and gold color sets across every section.">
+<meta name="theme-color" content="#0F2A4A">
+<link rel="apple-touch-icon" href="favicon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:light}
-:root[data-p="E"]{--bg:#FFFFFF;--alt:#F2F5F9;--card:#FFFFFF;--ink:#0B0B0C;--muted:#55606B;--nav:#0F2A4A;--navtext:#C7D3E1;--navline:#2A4466;--navword:#FFFFFF;--dark:#0F2A4A;--darksoft:#C7D3E1;--darkline:#2A4466;--logobar:#FFFFFF;--logotag:#9DB8D8;--cta:#FFFFFF;--ctatext:#0F2A4A;--hero:#0F2A4A;--herotext:#FFFFFF;--herosoft:#D4DEEA;--heroeb:#9DB8D8;--b1:#FFFFFF;--b1t:#0F2A4A;--b2:#0B1E35;--b2t:#FFFFFF;--strip:#0B1E35;--accent:#0F2A4A;--accent-t:#0F2A4A;--darkeb:#9DB8D8}
-:root[data-p="I"]{--bg:#FFFFFF;--alt:#F2F5F9;--card:#FFFFFF;--ink:#0B0B0C;--muted:#55606B;--nav:#0F2A4A;--navtext:#C7D3E1;--navline:#2A4466;--navword:#FFFFFF;--dark:#0F2A4A;--darksoft:#C7D3E1;--darkline:#2A4466;--logobar:#C9A227;--logotag:#D9C27A;--cta:#C9A227;--ctatext:#0B1E35;--hero:#0F2A4A;--herotext:#FFFFFF;--herosoft:#D4DEEA;--heroeb:#C9A227;--b1:#C9A227;--b1t:#0B1E35;--b2:#FFFFFF;--b2t:#0F2A4A;--strip:#0B1E35;--accent:#C9A227;--accent-t:#86680F;--darkeb:#C9A227}
-:root[data-p="H"]{--bg:#FFFFFF;--alt:#F2F5F9;--card:#FFFFFF;--ink:#0B0B0C;--muted:#55606B;--nav:#0F2A4A;--navtext:#C7D3E1;--navline:#2A4466;--navword:#FFFFFF;--dark:#0F2A4A;--darksoft:#C7D3E1;--darkline:#2A4466;--logobar:#FF5A5F;--logotag:#9DB8D8;--cta:#FF5A5F;--ctatext:#0B0B0C;--hero:#0F2A4A;--herotext:#FFFFFF;--herosoft:#D4DEEA;--heroeb:#FF5A5F;--b1:#FF5A5F;--b1t:#0B0B0C;--b2:#FFFFFF;--b2t:#0F2A4A;--strip:#0B1E35;--accent:#FF5A5F;--accent-t:#0F2A4A;--darkeb:#FF5A5F}
-:root[data-p="F"]{--bg:#FFFFFF;--alt:#F3F5FA;--card:#FFFFFF;--ink:#0B0B0C;--muted:#5A5F5C;--nav:#0B0B0C;--navtext:#C9CCCA;--navline:#2A2C2B;--navword:#FFFFFF;--dark:#0B0B0C;--darksoft:#C9CCCA;--darkline:#2A2C2B;--logobar:#3B6BF0;--logotag:#A9BEF3;--cta:#1D4ED8;--ctatext:#FFFFFF;--hero:#1D4ED8;--herotext:#FFFFFF;--herosoft:#DCE5FB;--heroeb:#BFD0FA;--b1:#FFFFFF;--b1t:#0B0B0C;--b2:#0B0B0C;--b2t:#FFFFFF;--strip:#0B0B0C;--accent:#1D4ED8;--accent-t:#1D4ED8;--darkeb:#7FA0F0}
-:root[data-p="G"]{--bg:#141415;--alt:#1B1B1D;--card:#222225;--ink:#FFFFFF;--muted:#B5B8B6;--nav:#0B0B0C;--navtext:#C9CCCA;--navline:#2A2C2B;--navword:#FFFFFF;--dark:#0B0B0C;--darksoft:#C9CCCA;--darkline:#2A2C2B;--logobar:#4DB5FF;--logotag:#9ED5FF;--cta:#4DB5FF;--ctatext:#0B0B0C;--hero:#0B0B0C;--herotext:#FFFFFF;--herosoft:#C9CCCA;--heroeb:#4DB5FF;--b1:#4DB5FF;--b1t:#0B0B0C;--b2:#FFFFFF;--b2t:#0B0B0C;--strip:#1C1C1E;--accent:#4DB5FF;--accent-t:#4DB5FF;--darkeb:#4DB5FF}
-:root[data-p="A"]{--bg:#FFFFFF;--alt:#F4F5F4;--card:#FFFFFF;--ink:#0B0B0C;--muted:#5A5F5C;--nav:#0B0B0C;--navtext:#C9CCCA;--navline:#2A2C2B;--navword:#FFFFFF;--dark:#0B0B0C;--darksoft:#C9CCCA;--darkline:#2A2C2B;--logobar:#1E9A6C;--logotag:#9FCDB8;--cta:#12704F;--ctatext:#FFFFFF;--hero:#12704F;--herotext:#FFFFFF;--herosoft:#E3F0EA;--heroeb:#CFE5DB;--b1:#FFFFFF;--b1t:#0B0B0C;--b2:#0B0B0C;--b2t:#FFFFFF;--strip:#0B0B0C;--accent:#12704F;--accent-t:#12704F;--darkeb:#9FCDB8}
-:root[data-p="B"]{--bg:#FFFFFF;--alt:#F4F5F4;--card:#FFFFFF;--ink:#0B0B0C;--muted:#5A5F5C;--nav:#0B0B0C;--navtext:#C9CCCA;--navline:#2A2C2B;--navword:#FFFFFF;--dark:#0B0B0C;--darksoft:#C9CCCA;--darkline:#2A2C2B;--logobar:#FF5A5F;--logotag:#9FCDB8;--cta:#FF5A5F;--ctatext:#0B0B0C;--hero:#12704F;--herotext:#FFFFFF;--herosoft:#E3F0EA;--heroeb:#CFE5DB;--b1:#FF5A5F;--b1t:#0B0B0C;--b2:#0B0B0C;--b2t:#FFFFFF;--strip:#0B0B0C;--accent:#FF5A5F;--accent-t:#12704F;--darkeb:#FF5A5F}
-:root[data-p="C"]{--bg:#141415;--alt:#1B1B1D;--card:#222225;--ink:#FFFFFF;--muted:#B5B8B6;--nav:#0B0B0C;--navtext:#C9CCCA;--navline:#2A2C2B;--navword:#FFFFFF;--dark:#0B0B0C;--darksoft:#C9CCCA;--darkline:#2A2C2B;--logobar:#FF5A5F;--logotag:#FF9A9D;--cta:#FF5A5F;--ctatext:#0B0B0C;--hero:#0B0B0C;--herotext:#FFFFFF;--herosoft:#C9CCCA;--heroeb:#FF5A5F;--b1:#FF5A5F;--b1t:#0B0B0C;--b2:#FFFFFF;--b2t:#0B0B0C;--strip:#1C1C1E;--accent:#FF5A5F;--accent-t:#FF5A5F;--darkeb:#FF5A5F}
-:root[data-p="D"]{--bg:#FFFFFF;--alt:#FFF4F3;--card:#FFFFFF;--ink:#0B0B0C;--muted:#5A5F5C;--dark:#0B0B0C;--darksoft:#C9CCCA;--darkline:#2A2C2B;--nav:#FFFFFF;--navtext:#5A5F5C;--navline:#E2E5E3;--navword:#0B0B0C;--logobar:#FF5A5F;--logotag:#D93338;--cta:#0B0B0C;--ctatext:#FFFFFF;--hero:#FFF0EF;--herotext:#0B0B0C;--herosoft:#4A4D4C;--heroeb:#D93338;--b1:#FF5A5F;--b1t:#0B0B0C;--b2:#0B0B0C;--b2t:#FFFFFF;--strip:#0B0B0C;--accent:#FF5A5F;--accent-t:#D93338;--darkeb:#FF5A5F}
+:root{color-scheme:light;--bg:#FFFFFF;--alt:#F2F5F9;--card:#FFFFFF;--ink:#0B0B0C;--muted:#55606B;--nav:#0F2A4A;--navtext:#C7D3E1;--navline:#2A4466;--navword:#FFFFFF;--dark:#0F2A4A;--darksoft:#C7D3E1;--darkline:#2A4466;--logobar:#FFFFFF;--logotag:#9DB8D8;--cta:#FFFFFF;--ctatext:#0F2A4A;--hero:#0F2A4A;--herotext:#FFFFFF;--herosoft:#D4DEEA;--heroeb:#9DB8D8;--b1:#FFFFFF;--b1t:#0F2A4A;--b2:#0B1E35;--b2t:#FFFFFF;--strip:#0B1E35;--accent:#0F2A4A;--accent-t:#0F2A4A;--darkeb:#9DB8D8}
 
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;padding-bottom:150px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 h1,h2,h3{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;margin:0;line-height:.92}
@@ -59,7 +51,7 @@ h1,h2,h3{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;marg
 .hero img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
 .strip{background:var(--strip)}
 .strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.strip div{padding:16px 18px;color:#fff;font:700 16px 'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase;border-left:3px solid var(--accent)}
+.strip .wrap>div{padding:16px 18px;color:#fff;font:700 16px 'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase;border-left:3px solid var(--accent)}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:36px}.hero .copy{padding-bottom:0}.strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="hero" id="top"><div class="wrap">
@@ -144,6 +136,7 @@ h1,h2,h3{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;marg
 .line{border:2px solid var(--darkline);padding:18px 20px}
 .line .k{font:700 14px 'Barlow Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--darksoft)}
 .line .v{font:800 28px 'Barlow Condensed',sans-serif;overflow-wrap:anywhere}
+.line .v a{color:inherit;text-decoration:none}
 .closing{margin:36px 0 0;font:800 32px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;max-width:28ch}
 @media(max-width:640px){.lines{grid-template-columns:minmax(0,1fr)}}
 footer{background:var(--dark);color:var(--darksoft);border-top:1px solid var(--darkline);font-size:13px}
@@ -153,19 +146,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <span class="eb" style="color:var(--darkeb)">Ready to get started?</span><h2>Contact Mike Steele</h2>
 <p class="lead">Reach out to learn more or schedule sessions. Sessions start January 2027.</p>
 <div class="intake"><div><div class="t">Athlete Intake Questionnaire</div><div class="d">New athletes: fill this out first so Mike can prepare for your first session.</div></div><a href="https://forms.gle/uB4Sv996ux8MWVwo7">Start questionnaire →</a></div>
-<div class="lines"><div class="line"><div class="k">Email</div><div class="v">Msteele15@gmail.com</div></div><div class="line"><div class="k">Phone</div><div class="v">(773) 561-4949</div></div></div>
+<div class="lines"><div class="line"><div class="k">Email</div><div class="v"><a href="mailto:Msteele15@gmail.com?subject=Steele%20Mental%20Performance">Msteele15@gmail.com</a></div></div><div class="line"><div class="k">Phone</div><div class="v"><a href="tel:+17735614949">(773) 561-4949</a></div></div></div>
 <p class="closing">Together, let's help our athletes build the mental resilience, confidence, and joy to thrive.</p>
 </div></section>
 <footer><div class="wrap"><span>Steele Mental Performance · Arlington Heights, IL</span><span>Powered by tempo.</span></div></footer>
 
-<style>
-.picker{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:40;display:flex;gap:6px;flex-wrap:wrap;justify-content:center;background:#fff;border:1px solid #D9DBDF;border-radius:18px;padding:8px;box-shadow:0 6px 24px rgba(0,0,0,.18);width:max-content;max-width:calc(100vw - 24px)}
-.picker p{flex-basis:100%;margin:0 0 2px;text-align:center;font:600 12px Manrope;color:#55585E}
-.picker button{display:flex;align-items:center;gap:7px;min-height:36px;padding:5px 11px;border-radius:999px;border:1.5px solid transparent;background:#F2F3F5;color:#0B0B0C;font:600 12.5px Manrope;cursor:pointer}
-.picker button[aria-pressed="true"]{border-color:#0B0B0C;background:#fff}
-.picker i{display:flex;width:28px;height:14px;border-radius:999px;overflow:hidden;flex:none;border:1px solid #ddd}.picker i b{flex:1}
-</style>
-<div class="picker" role="group" aria-label="Color set"><p>Mockup: tap a color set</p><button type="button" id="p-E" data-p="E" aria-pressed="false"><i><b style="background:#0F2A4A"></b><b style="background:#FFFFFF"></b><b style="background:#0B1E35"></b></i>Navy &amp; white</button><button type="button" id="p-I" data-p="I" aria-pressed="false"><i><b style="background:#0F2A4A"></b><b style="background:#FFFFFF"></b><b style="background:#C9A227"></b></i>Navy, white &amp; gold</button><button type="button" id="p-H" data-p="H" aria-pressed="false"><i><b style="background:#0F2A4A"></b><b style="background:#FF5A5F"></b><b style="background:#FFFFFF"></b></i>Navy + light red</button><button type="button" id="p-F" data-p="F" aria-pressed="false"><i><b style="background:#1D4ED8"></b><b style="background:#FFFFFF"></b><b style="background:#0B0B0C"></b></i>Royal blue &amp; black</button><button type="button" id="p-G" data-p="G" aria-pressed="false"><i><b style="background:#0B0B0C"></b><b style="background:#4DB5FF"></b><b style="background:#FFFFFF"></b></i>Black + sky blue</button><button type="button" id="p-A" data-p="A" aria-pressed="false"><i><b style="background:#12704F"></b><b style="background:#FFFFFF"></b><b style="background:#0B0B0C"></b></i>Jade, white &amp; black</button><button type="button" id="p-B" data-p="B" aria-pressed="false"><i><b style="background:#12704F"></b><b style="background:#FF5A5F"></b><b style="background:#0B0B0C"></b></i>Jade + light red</button><button type="button" id="p-C" data-p="C" aria-pressed="false"><i><b style="background:#0B0B0C"></b><b style="background:#FF5A5F"></b><b style="background:#FFFFFF"></b></i>Black + light red</button><button type="button" id="p-D" data-p="D" aria-pressed="false"><i><b style="background:#FFFFFF"></b><b style="background:#FF5A5F"></b><b style="background:#0B0B0C"></b></i>White, light red &amp; black</button></div>
-<script>{const r=document.documentElement,bs=[...document.querySelectorAll('.picker button')];const set=p=>{r.dataset.p=p;bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===p));try{localStorage.setItem('sath',p)}catch(e){}};let p='E';try{p=localStorage.getItem('sath')||p}catch(e){}set(p);bs.forEach(b=>b.addEventListener('click',()=>set(b.dataset.p)));}</script>
 </body>
 </html>
