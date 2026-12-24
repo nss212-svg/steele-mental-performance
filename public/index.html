@@ -43,7 +43,7 @@ footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:w
 .how{grid-template-columns:1fr;gap:32px;padding:80px 20px}.coach{grid-template-columns:1fr;gap:24px;padding:72px 20px}.contact{padding:76px 20px 48px}.intake{padding:28px 20px 26px}footer{padding:26px 20px}}
 /* The slash: same lean as the bar in the STEELE logo (1 across for every 4 down) */
 .hero{--P:min(46%,740px);--H:min(760px,56vw);--o:calc(var(--H)*.25);grid-template-columns:1fr var(--P);overflow:hidden}
-.hero h1{font-size:clamp(46px,6.1vw,96px)}.hero .t{position:relative;z-index:1;padding-right:0}.hero .t p{max-width:21em}
+.hero h1{font-size:clamp(46px,6.1vw,96px)}.hero .t{position:relative;z-index:1;padding:clamp(36px,6vw,92px) 0 40px 32px;justify-content:flex-start;align-items:flex-start}.hero .t p{max-width:21em}
 .pic{position:relative;height:var(--H)}
 .hero .pic img{height:100%;clip-path:polygon(var(--o) 0,100% 0,100% 100%,0 100%)}
 .pic::before{content:"";position:absolute;z-index:1;top:0;left:-26px;height:100%;width:calc(var(--o) + 26px);background:#fff;clip-path:polygon(var(--o) 0,100% 0,26px 100%,0 100%)}
@@ -60,19 +60,24 @@ footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:w
 .play{border:0;background:none;padding:0;cursor:pointer;width:100%;color:inherit}.play svg{width:100%;height:auto;overflow:visible;fill:none;stroke:#0F2A4A;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
 .play .n{stroke:#8297AE}.play .m{stroke-width:6}.play .ball{fill:#0F2A4A;stroke:none}.play .ring,.play .hit{transform-box:fill-box;transform-origin:center}
 nav a{white-space:nowrap}
+/* Athlete questionnaire: in the header and right under the headline */
+nav .ask{background:#fff;color:#0F2A4A;align-self:center;height:48px;margin-left:12px}nav .ask:hover{background:#D5DFEA}
+.start{background:#fff;color:#0F2A4A;text-decoration:none;font:600 26px/1.2 'Sofia Sans Semi Condensed',sans-serif;padding:20px 30px;margin-top:34px}.start:hover{background:#D5DFEA}
+.start:focus-visible{outline-color:#fff}
+@media(max-width:1080px){header{height:auto;flex-wrap:wrap;padding:12px 0 0 32px}header .pw{padding:0 32px 0 0}nav{order:3;width:calc(100% + 32px);margin:8px 0 0 -32px;padding:0 12px 12px;justify-content:space-between}nav a{padding:12px 20px}}
 @media(max-width:1100px){.skills li{grid-template-columns:1fr 360px}.skills li p{grid-column:1/-1}}
 @media(max-width:800px){.hero{--H:100vw}.hero .pic{width:100%}@keyframes sweep{from{transform:translateX(calc(100vw + 26px))}}
 .go{display:grid}.go a:last-child{width:auto;padding-left:20px;clip-path:none}
-.hero .t{padding-right:20px}.coach{grid-template-columns:1fr;padding:0;gap:0;min-height:0}.coach .cut{min-height:190px;margin-right:36px;padding:24px 60px 24px 20px;clip-path:polygon(0 0,100% 0,calc(100% - 47px) 100%,0 100%)}.coach>div:last-child{padding:40px 20px 64px}
+header{padding-left:20px}header .pw{padding-right:20px}nav{flex-wrap:wrap;width:calc(100% + 20px);margin-left:-20px;padding:0 8px}nav .ask{flex:0 0 calc(100% + 16px);margin:4px -8px 0;height:52px;justify-content:center}.hero{flex-direction:column}.hero .t{padding:26px 20px 34px}.start{align-self:stretch;text-align:center;font-size:23px;padding:18px 12px;margin-top:26px}.coach{grid-template-columns:1fr;padding:0;gap:0;min-height:0}.coach .cut{min-height:190px;margin-right:36px;padding:24px 60px 24px 20px;clip-path:polygon(0 0,100% 0,calc(100% - 47px) 100%,0 100%)}.coach>div:last-child{padding:40px 20px 64px}
 nav a{white-space:nowrap;padding-inline:8px}.skills>p{padding:0 20px 24px}.skills li{grid-template-columns:1fr;gap:14px;padding:24px 20px}.play{max-width:420px}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header id="top"><a href="#top"><svg viewBox="0 0 240 80" role="img" aria-label="Steele Mental Performance"><polygon points="8,62 20,14 34,14 22,62" fill="#FFFFFF"/><text x="40" y="58" font-family="Barlow Condensed" font-weight="800" font-size="58" letter-spacing="1" fill="#FFFFFF">STEELE</text><text x="42" y="75" font-family="Barlow Condensed" font-weight="700" font-size="14" letter-spacing="4.2" fill="#9DB8D8">MENTAL PERFORMANCE</text></svg></a><nav aria-label="Main"><a href="#skills">Skills</a><a href="#how">How it works</a><a href="#coach">Coach</a><a href="#contact">Contact</a></nav><p class="pw">Powered by <b class="tempo">tempo</b></p></header>
+<header id="top"><a href="#top"><svg viewBox="0 0 240 80" role="img" aria-label="Steele Mental Performance"><polygon points="8,62 20,14 34,14 22,62" fill="#FFFFFF"/><text x="40" y="58" font-family="Barlow Condensed" font-weight="800" font-size="58" letter-spacing="1" fill="#FFFFFF">STEELE</text><text x="42" y="75" font-family="Barlow Condensed" font-weight="700" font-size="14" letter-spacing="4.2" fill="#9DB8D8">MENTAL PERFORMANCE</text></svg></a><nav aria-label="Main"><a href="#skills">Skills</a><a href="#how">How it works</a><a href="#coach">Coach</a><a href="#contact">Contact</a><a class="ask" href="https://forms.gle/uB4Sv996ux8MWVwo7">Athlete questionnaire</a></nav><p class="pw">Powered by <b class="tempo">tempo</b></p></header>
 <main>
-<section class="hero"><div class="t"><h1>Mental performance coaching with Mike Steele</h1><p>Build the confidence, composure, and focus to perform at your best, in your sport and beyond.</p></div><div class="pic"><img src="mike.jpg" alt="Mike Steele outdoors beside an athletic field, wearing a black cap and glasses" width="674" height="648"></div></section>
-<div class="go"><a class="solid" href="#contact">Schedule sessions</a><a href="https://forms.gle/uB4Sv996ux8MWVwo7">Athlete intake form</a></div>
+<section class="hero"><div class="t"><h1>Mental performance coaching with Mike Steele</h1><p>Build the confidence, composure, and focus to perform at your best, in your sport and beyond.</p><a class="start" href="https://forms.gle/uB4Sv996ux8MWVwo7">Athlete intake questionnaire</a></div><div class="pic"><img src="mike.jpg" alt="Mike Steele outdoors beside an athletic field, wearing a black cap and glasses" width="674" height="648"></div></section>
+<div class="go"><a class="solid" href="#contact">Schedule sessions</a><a href="#how">How it works</a></div>
 <section class="why"><h2>It’s about reaching your potential.</h2><p>School, competition, and everyday life bring real pressure. Mental performance coaching gives athletes practical tools to manage that pressure, learn from mistakes, and play with confidence and joy.</p></section>
 <section class="w skills" id="skills"><h2>Skills athletes will build</h2><p>Tap a play to run it again.</p><ul>
 <li><h3>Emotional regulation and mental toughness</h3><button class="play" type="button" aria-label="Run the emotional regulation play again"><svg viewBox="0 0 420 190" data-e="calm" aria-hidden="true"><circle class="ring" cx="384" cy="96" r="21"/><path class="m" pathLength="1" d="M24 100L42 26L60 170L79 22L97 160L115 42L132 146L148 62C158 34 176 134 200 112S240 82 268 95S330 97 384 96"/><circle class="ball" cx="384" cy="96" r="11"/></svg></button><p>Stay calm, focused, and present in <span style="white-space:nowrap">high-stakes</span> moments.</p></li>
